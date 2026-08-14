@@ -1,0 +1,29 @@
+{
+  "fusionReactions": [
+    { "id": "h_h_he4",       "inputs": [{ "isotope": "H-1",   "count": 2 }], "output": "He-4",  "energyMeV": 24.0,  "craftTimeSeconds": 2.0 },
+    { "id": "d_d_he4",       "inputs": [{ "isotope": "D-2",   "count": 2 }], "output": "He-4",  "energyMeV": 30.0,  "craftTimeSeconds": 1.4 },
+    { "id": "he4_he4_be8",   "inputs": [{ "isotope": "He-4",  "count": 2 }], "output": "Be-8",  "energyMeV": -0.09, "craftTimeSeconds": 1.0 },
+    { "id": "be8_he4_c12",   "inputs": [{ "isotope": "Be-8",  "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "C-12",  "energyMeV": 7.367, "craftTimeSeconds": 1.0, "resonanceBonus": true },
+    { "id": "c12_he4_o16",   "inputs": [{ "isotope": "C-12",  "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "O-16",  "energyMeV": 7.16,  "craftTimeSeconds": 1.6 },
+    { "id": "o16_he4_ne20",  "inputs": [{ "isotope": "O-16",  "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Ne-20", "energyMeV": 4.73,  "craftTimeSeconds": 1.8 },
+    { "id": "ne20_he4_mg24", "inputs": [{ "isotope": "Ne-20", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Mg-24", "energyMeV": 9.31,  "craftTimeSeconds": 2.0 },
+    { "id": "mg24_he4_si28", "inputs": [{ "isotope": "Mg-24", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Si-28", "energyMeV": 9.98,  "craftTimeSeconds": 2.2 },
+    { "id": "si28_he4_s32",  "inputs": [{ "isotope": "Si-28", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "S-32",  "energyMeV": 6.95,  "craftTimeSeconds": 2.4 },
+    { "id": "s32_he4_ar36",  "inputs": [{ "isotope": "S-32",  "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Ar-36", "energyMeV": 6.64,  "craftTimeSeconds": 2.6 },
+    { "id": "ar36_he4_ca40", "inputs": [{ "isotope": "Ar-36", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Ca-40", "energyMeV": 7.04,  "craftTimeSeconds": 2.8 },
+    { "id": "ca40_he4_ti44", "inputs": [{ "isotope": "Ca-40", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Ti-44", "energyMeV": 5.13,  "craftTimeSeconds": 3.0 },
+    { "id": "ti44_he4_cr48", "inputs": [{ "isotope": "Ti-44", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Cr-48", "energyMeV": 7.70,  "craftTimeSeconds": 3.2 },
+    { "id": "cr48_he4_fe52", "inputs": [{ "isotope": "Cr-48", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Fe-52", "energyMeV": 7.94,  "craftTimeSeconds": 3.4 },
+    { "id": "fe52_he4_ni56", "inputs": [{ "isotope": "Fe-52", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Ni-56", "energyMeV": 8.00,  "craftTimeSeconds": 3.6 },
+    { "id": "ni56_he4_zn60", "inputs": [{ "isotope": "Ni-56", "count": 1 }, { "isotope": "He-4", "count": 1 }], "output": "Zn-60", "energyMeV": -5.0,  "craftTimeSeconds": 4.0 }
+  ],
+  "captureReactions": [
+    { "id": "route_a_pt",   "input": "Pt-196", "neutronType": "thermal", "output": "Pt-197", "crossSectionBarn": 0.7,    "route": "A", "mode": "capture" },
+    { "id": "route_b_hg",   "input": "Hg-196", "neutronType": "thermal", "output": "Hg-197", "crossSectionBarn": 3080,  "route": "B", "mode": "capture" },
+    { "id": "route_c_hg",   "input": "Hg-198", "neutronType": "fast",    "output": "Hg-197", "crossSectionBarn": 1.5,   "route": "C", "mode": "n2n" },
+    { "id": "overshoot_au", "input": "Au-197", "neutronType": "any",     "output": "Au-198", "crossSectionBarn": 98.7,  "route": "overshoot", "mode": "capture" }
+  ],
+  "specialReactions": [
+    { "id": "route_d_pb", "input": "Pb-208", "output": "Au-203", "powerCostMW": 500, "mode": "collision", "route": "D" }
+  ]
+}

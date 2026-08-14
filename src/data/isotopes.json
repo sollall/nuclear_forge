@@ -1,0 +1,39 @@
+[
+  { "id": "H-1",   "symbol": "H",  "massNumber": 1,   "atomicNumber": 1,  "name": "水素",      "stable": true,  "category": "fuel",  "color": "#7fd6ff" },
+  { "id": "D-2",   "symbol": "D",  "massNumber": 2,   "atomicNumber": 1,  "name": "重水素",    "stable": true,  "category": "fuel",  "color": "#4fb8ef" },
+
+  { "id": "He-4",  "symbol": "He", "massNumber": 4,   "atomicNumber": 2,  "name": "ヘリウム",  "stable": true,  "category": "light", "color": "#ffe27f" },
+  { "id": "Be-8",  "symbol": "Be", "massNumber": 8,   "atomicNumber": 4,  "name": "ベリリウム", "stable": false, "category": "light", "color": "#ff9f6e",
+    "halfLifeSeconds": 8.19e-17, "decayMode": "alpha", "decayProduct": "He-4" },
+  { "id": "C-12",  "symbol": "C",  "massNumber": 12,  "atomicNumber": 6,  "name": "炭素",      "stable": true,  "category": "light", "color": "#8a8a8a" },
+  { "id": "O-16",  "symbol": "O",  "massNumber": 16,  "atomicNumber": 8,  "name": "酸素",      "stable": true,  "category": "light", "color": "#7fa8ff" },
+  { "id": "Ne-20", "symbol": "Ne", "massNumber": 20,  "atomicNumber": 10, "name": "ネオン",    "stable": true,  "category": "light", "color": "#ff7fe6" },
+  { "id": "Mg-24", "symbol": "Mg", "massNumber": 24,  "atomicNumber": 12, "name": "マグネシウム", "stable": true, "category": "light", "color": "#9dff7f" },
+  { "id": "Si-28", "symbol": "Si", "massNumber": 28,  "atomicNumber": 14, "name": "ケイ素",    "stable": true,  "category": "medium", "color": "#c9a5ff" },
+  { "id": "S-32",  "symbol": "S",  "massNumber": 32,  "atomicNumber": 16, "name": "硫黄",      "stable": true,  "category": "medium", "color": "#ffe97f" },
+  { "id": "Ar-36", "symbol": "Ar", "massNumber": 36,  "atomicNumber": 18, "name": "アルゴン",  "stable": true,  "category": "medium", "color": "#7fffe0" },
+  { "id": "Ca-40", "symbol": "Ca", "massNumber": 40,  "atomicNumber": 20, "name": "カルシウム", "stable": true, "category": "medium", "color": "#dcdcdc" },
+  { "id": "Ti-44", "symbol": "Ti", "massNumber": 44,  "atomicNumber": 22, "name": "チタン",    "stable": true,  "category": "medium", "color": "#b0b8c4" },
+  { "id": "Cr-48", "symbol": "Cr", "massNumber": 48,  "atomicNumber": 24, "name": "クロム",    "stable": true,  "category": "medium", "color": "#9fb0c0" },
+  { "id": "Fe-52", "symbol": "Fe", "massNumber": 52,  "atomicNumber": 26, "name": "鉄",        "stable": true,  "category": "medium", "color": "#c47a4a" },
+  { "id": "Ni-56", "symbol": "Ni", "massNumber": 56,  "atomicNumber": 28, "name": "ニッケル",  "stable": true,  "category": "medium", "color": "#b8c0c8" },
+  { "id": "Zn-60", "symbol": "Zn", "massNumber": 60,  "atomicNumber": 30, "name": "亜鉛",      "stable": true,  "category": "heavy", "color": "#a0a8b0" },
+
+  { "id": "Pt-196", "symbol": "Pt", "massNumber": 196, "atomicNumber": 78, "name": "白金",      "stable": true,  "category": "ore",   "color": "#e5e4e2" },
+  { "id": "Pt-197", "symbol": "Pt", "massNumber": 197, "atomicNumber": 78, "name": "白金197",   "stable": false, "category": "ore",   "color": "#f0c8c8",
+    "halfLifeSeconds": 71604, "decayMode": "beta-", "decayProduct": "Au-197" },
+
+  { "id": "Hg-196", "symbol": "Hg", "massNumber": 196, "atomicNumber": 80, "name": "水銀196",   "stable": true,  "category": "ore",   "color": "#c0c8d0" },
+  { "id": "Hg-197", "symbol": "Hg", "massNumber": 197, "atomicNumber": 80, "name": "水銀197",   "stable": false, "category": "ore",   "color": "#e0c8f0",
+    "halfLifeSeconds": 230904, "decayMode": "EC", "decayProduct": "Au-197" },
+  { "id": "Hg-198", "symbol": "Hg", "massNumber": 198, "atomicNumber": 80, "name": "水銀198",   "stable": true,  "category": "ore",   "color": "#a8b8c8" },
+  { "id": "Hg-203", "symbol": "Hg", "massNumber": 203, "atomicNumber": 80, "name": "水銀203",   "stable": true,  "category": "waste", "color": "#889098" },
+
+  { "id": "Au-197", "symbol": "Au", "massNumber": 197, "atomicNumber": 79, "name": "金",        "stable": true,  "category": "gold",  "color": "#ffd24a" },
+  { "id": "Au-198", "symbol": "Au", "massNumber": 198, "atomicNumber": 79, "name": "金198",     "stable": false, "category": "gold",  "color": "#ffb347",
+    "halfLifeSeconds": 232893.84, "decayMode": "beta-", "decayProduct": "Hg-198" },
+  { "id": "Au-203", "symbol": "Au", "massNumber": 203, "atomicNumber": 79, "name": "金203",     "stable": false, "category": "gold",  "color": "#ff8c3c",
+    "halfLifeSeconds": 3e-6, "decayMode": "beta-", "decayProduct": "Hg-203" },
+
+  { "id": "Pb-208", "symbol": "Pb", "massNumber": 208, "atomicNumber": 82, "name": "鉛",        "stable": true,  "category": "ore",   "color": "#5a6270" }
+]
