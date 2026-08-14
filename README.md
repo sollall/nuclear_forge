@@ -21,6 +21,18 @@ npm run dev
 
 コマンド実行後に表示される URL(例: `http://localhost:5173`)をブラウザで開いてください。ファイルを保存すると自動でリロードされます。
 
+## Docker での開発
+
+Node.js をローカルにインストールしなくても、Docker があれば開発サーバーを起動できます。
+
+```bash
+docker compose up
+```
+
+`http://localhost:5173` をブラウザで開いてください。ソースコードはホストとコンテナ間でマウントされているため、ファイルを保存すると自動でリロードされます。
+
+停止する場合は `Ctrl+C`、または別ターミナルから `docker compose down` を実行してください。依存関係(`package.json`)を変更した場合は `docker compose up --build` で再ビルドしてください。
+
 ## ビルド
 
 ```bash
